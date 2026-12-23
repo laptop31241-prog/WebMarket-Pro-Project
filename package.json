@@ -1,0 +1,12 @@
+{
+  "name": "webmarket-pro",
+  "version": "1.0.0",
+  "description": "WebMarket Pro – marketplace for buying and selling ready-made websites",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "create-admin": "node --no-warnings scripts/create-admin.js",
+    "test": "node --no-warnings test/run-tests.js"
+  }
+}

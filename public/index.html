@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WebMarket Pro – Buy and Sell Ready-Made Websites</title>
+<meta name="description" content="Discover professionally designed, ready-to-use websites for your business, portfolio and online store. Buy or sell ready-made websites on WebMarket Pro.">
+<meta name="theme-color" content="#0a1128">
+<meta property="og:title" content="WebMarket Pro – Website Marketplace">
+<meta property="og:description" content="Find your perfect website. Start your online journey.">
+<meta property="og:type" content="website">
+<link rel="icon" href="/logo.png" type="image/png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header id="top">
+ <div class="wrap nav">
+  <a href="#home" class="logo" aria-label="WebMarket Pro home"><img src="/logo.png" alt="WebMarket Pro" width="560" height="253"></a>
+  <nav class="links" id="links" aria-label="Main">
+   <a href="#home" data-nav="home">Home</a><a href="#explore" data-nav="explore">Explore Websites</a><a href="#categories" data-nav="categories">Categories</a><a href="#about" data-nav="about">About Us</a><a href="#contact" data-nav="contact">Contact</a>
+   <div class="m-only" id="mAuth"></div>
+  </nav>
+  <div class="act">
+   <div id="authArea" style="display:flex;gap:10px;align-items:center"></div>
+   <button class="btn pri sm" data-action="sell">Sell Your Website</button>
+   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+ </div>
+</header>
+
+<main>
+<div id="home-view">
+<section class="hero" id="home">
+ <div class="wrap hg">
+  <div>
+   <span class="pill">✦ Buy and sell ready-made websites</span>
+   <h1>Find Your Perfect Website. <span>Start Your Online Journey.</span></h1>
+   <p class="sub">Discover professionally designed, ready-to-use websites for your business, portfolio and online store.</p>
+   <form class="search" id="heroSearch" role="search">
+    <input id="q" type="search" name="q" placeholder="Search websites, e.g. restaurant, portfolio…" aria-label="Search websites" autocomplete="off" maxlength="80">
+    <button class="btn pri sm" type="submit">Search</button>
+   </form>
+   <div class="hb"><a class="btn pri" href="#explore">Explore Websites →</a><a class="btn sec" href="#categories">Browse Categories</a></div>
+   <div class="stats" id="stats" aria-label="Marketplace statistics"></div>
+  </div>
+  <div class="mock" id="mock" aria-hidden="true"></div>
+ </div>
+</section>
+
+<section id="explore">
+ <div class="wrap">
+  <div class="sh rev"><span class="tag">Featured Websites</span><h2>Browse available websites</h2><p>Every listing is reviewed by our team before it goes live.</p></div>
+  <div class="tools rev">
+   <div class="chips" id="chips" role="group" aria-label="Filter by category"></div>
+   <select class="sort" id="sort" aria-label="Sort websites"><option value="pop">Most popular</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="new">Newest</option></select>
+  </div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+ </div>
+</section>
+
+<section class="cats" id="categories">
+ <div class="wrap">
+  <div class="sh rev"><span class="tag">Categories</span><h2>Browse by website type</h2><p>Pick a category to filter the marketplace.</p></div>
+  <div class="cg" id="cg"></div>
+ </div>
+</section>
+
+<section class="light" id="about">
+ <div class="wrap">
+  <div class="sh rev"><span class="tag">Why Choose Us</span><h2>A marketplace built on trust</h2><p>WebMarket Pro connects website creators with buyers who want to launch quickly.</p></div>
+  <div class="fg">
+   <div class="f rev"><div class="ic">🎨</div><h3>Professional Designs</h3><p>Every listing is manually reviewed and approved before it appears.</p></div>
+   <div class="f rev"><div class="ic">💰</div><h3>Fair Prices</h3><p>Sellers set their own prices, so you can compare options for any budget.</p></div>
+   <div class="f rev"><div class="ic">📱</div><h3>Live Demos</h3><p>Open each website’s live demo and test it on your own phone or desktop.</p></div>
+   <div class="f rev"><div class="ic">🔒</div><h3>Secure Transactions</h3><p>Payments are handled by a certified payment provider. We never see or store card numbers.</p></div>
+   <div class="f rev"><div class="ic">💬</div><h3>Customer Support</h3><p>Questions about an order? Send us a message and we’ll get back to you.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="dk" id="how">
+ <div class="wrap">
+  <div class="sh rev"><span class="tag">How It Works</span><h2>Go live in four simple steps</h2></div>
+  <div class="steps">
+   <div class="st rev"><div class="n">1</div><h3>Explore Websites</h3><p>Search and filter by category and budget.</p></div>
+   <div class="st rev"><div class="n">2</div><h3>Select Your Website</h3><p>Open the live demo and read the full details.</p></div>
+   <div class="st rev"><div class="n">3</div><h3>Make Payment</h3><p>Pay securely through our payment provider.</p></div>
+   <div class="st rev"><div class="n">4</div><h3>Receive Website Files</h3><p>Your download link appears in your account once payment is confirmed.</p></div>
+  </div>
+ </div>
+</section>
+
+<div class="cta"><div class="wrap"><div class="cb rev"><h2>Ready to Own Your Dream Website?</h2><p>Browse the marketplace, or list your own website for sale.</p><a class="btn wh" href="#explore">Explore Websites →</a></div></div></div>
+
+<section id="reviews" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rev"><span class="tag">Customer Reviews</span><h2>Verified buyer reviews</h2><p>Only customers who completed a purchase can leave a review.</p></div>
+  <div class="rg" id="rg"></div>
+ </div>
+</section>
+</div>
+
+<div id="page-view" class="wrap page" hidden></div>
+</main>
+
+<footer id="contact">
+ <div class="wrap">
+  <div class="fgrid">
+   <div><a href="#home" class="logo" aria-label="WebMarket Pro home"><img class="flogo" src="/logo.png" alt="WebMarket Pro" width="560" height="253"></a><p style="margin-top:14px">A marketplace for ready-made websites. Buy, launch and grow online.</p><div class="soc" id="soc"></div></div>
+   <div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#explore">Explore Websites</a></li><li><a href="#how">How It Works</a></li><li><button class="lk" data-action="sell">Sell Your Website</button></li></ul></div>
+   <div><h4>Categories</h4><ul id="fcats"></ul></div>
+   <div><h4>Contact</h4><ul id="fcontact"></ul></div>
+  </div>
+  <div class="cp">© <span id="yr"></span> WebMarket Pro. All rights reserved.</div>
+ </div>
+</footer>
+
+<div class="ov" id="ov" role="dialog" aria-modal="true"><div class="md" id="md"></div></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="/app.js"></script>
+</body>
+</html>
